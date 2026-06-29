@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marketplace academico para estudiantes UTP.">
+    <title>UTP Marketplace | Inicio</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+  </head>
+  <body data-page="home">
+    <div id="app-navbar"></div>
+    <main id="main-content" class="home-page">
+      <section class="hero">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <span class="badge badge-soft mb-3">Comunidad UTP</span>
+              <h1 class="hero-title display-5">Compra, vende e intercambia dentro de tu comunidad universitaria</h1>
+              <p class="lead text-secondary">Encuentra libros, accesorios, proyectos y servicios publicados por estudiantes.</p>
+              <form id="hero-search-form" class="search-panel d-flex flex-column flex-sm-row gap-2" role="search">
+                <label class="visually-hidden" for="hero-search-input">Buscar productos</label>
+                <input id="hero-search-input" class="form-control" type="search" placeholder="Buscar calculadora, libro, proyecto...">
+                <button class="btn btn-utp" type="submit"><i class="bi bi-search"></i> Buscar</button>
+              </form>
+            </div>
+            <div class="col-lg-5">
+              <div class="empty-state floating">
+                <i class="bi bi-shop"></i>
+                <h2 class="h4 mt-3">Marketplace academico</h2>
+                <p class="mb-0">Base lista para integrar Firebase y publicaciones reales.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Categorias</h2>
+            <p class="text-secondary">Organiza tus publicaciones por tipo de necesidad academica.</p>
+          </div>
+          <div id="categories-container" class="row g-3">
+            <div class="col-sm-6 col-lg"><article class="category-card"><i class="bi bi-book"></i><h3 class="h5 mt-3">Libros</h3></article></div>
+            <div class="col-sm-6 col-lg"><article class="category-card"><i class="bi bi-laptop"></i><h3 class="h5 mt-3">Tecnologia</h3></article></div>
+            <div class="col-sm-6 col-lg"><article class="category-card"><i class="bi bi-backpack"></i><h3 class="h5 mt-3">Accesorios</h3></article></div>
+            <div class="col-sm-6 col-lg"><article class="category-card"><i class="bi bi-cpu"></i><h3 class="h5 mt-3">Proyectos</h3></article></div>
+            <div class="col-sm-6 col-lg"><article class="category-card"><i class="bi bi-person-workspace"></i><h3 class="h5 mt-3">Servicios</h3></article></div>
+          </div>
+        </div>
+      </section>
+      <section class="section bg-white">
+        <div class="container">
+          <div class="section-heading d-flex flex-column flex-md-row justify-content-between gap-2">
+            <div>
+              <h2>Productos destacados</h2>
+              <p class="text-secondary">Muestras iniciales con datos mock.</p>
+            </div>
+            <a class="btn btn-outline-primary align-self-start" href="./pages/catalogo.html">Explorar catalogo</a>
+          </div>
+          <div id="featured-products" class="products-grid"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <h2>Como funciona</h2>
+              <ol class="list-group list-group-numbered">
+                <li class="list-group-item">Busca productos publicados por la comunidad.</li>
+                <li class="list-group-item">Agrega al carrito para simular la compra.</li>
+                <li class="list-group-item">Publica cuando Firebase este conectado.</li>
+              </ol>
+            </div>
+            <div class="col-md-6">
+              <h2>Beneficios</h2>
+              <ul class="list-group">
+                <li class="list-group-item">Interfaz responsive desde 360 px.</li>
+                <li class="list-group-item">Arquitectura sencilla para tres integrantes.</li>
+                <li class="list-group-item">Firebase preparado sin credenciales reales.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="text-center mt-5">
+            <a class="btn btn-utp me-2" href="./pages/catalogo.html">Explorar</a>
+            <a class="btn btn-outline-dark" href="./pages/publicar.html">Publicar</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="app-footer"></div>
+    <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite" aria-atomic="true"></div>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

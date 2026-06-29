@@ -1,0 +1,91 @@
+.btn-utp {
+  --bs-btn-bg: #{$utp-primary};
+  --bs-btn-border-color: #{$utp-primary};
+  --bs-btn-color: #{$utp-white};
+  --bs-btn-hover-bg: #{$utp-primary-dark};
+  --bs-btn-hover-border-color: #{$utp-primary-dark};
+  --bs-btn-hover-color: #{$utp-white};
+}
+
+.product-card,
+.category-card {
+  @include card-hover;
+  border: 1px solid rgba($utp-black, .08);
+  border-radius: $radius-md;
+  overflow: hidden;
+}
+
+.product-card {
+  height: 100%;
+
+  &__image {
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, rgba($utp-primary, .08), rgba($utp-black, .06));
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &__price {
+    color: $utp-primary;
+    font-size: 1.15rem;
+    font-weight: 800;
+  }
+}
+
+.category-card {
+  background: $utp-white;
+  padding: 1.25rem;
+
+  i {
+    color: $utp-primary;
+    font-size: 2rem;
+  }
+}
+
+.form-control,
+.form-select {
+  transition: border-color $transition-base, box-shadow $transition-base;
+}
+
+.badge-soft {
+  background: rgba($utp-primary, .12);
+  color: $utp-primary-dark;
+}
+
+.loader {
+  @include flex-center(.75rem);
+  color: $utp-gray;
+  min-height: 8rem;
+}
+
+.toast {
+  border: 0;
+  box-shadow: $shadow-md;
+}
+
+.modal-content {
+  border: 0;
+  border-radius: $radius-lg;
+}
+
+.empty-state {
+  background: $utp-white;
+  border: 1px dashed rgba($utp-black, .18);
+  border-radius: $radius-md;
+  padding: 2rem;
+  text-align: center;
+
+  i {
+    color: $utp-gray;
+    font-size: 2.5rem;
+  }
+}
+
+.search-panel,
+.filter-panel {
+  background: $utp-white;
+  border: 1px solid rgba($utp-black, .08);
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+  padding: 1rem;
+}

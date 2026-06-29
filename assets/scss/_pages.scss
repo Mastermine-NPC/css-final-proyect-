@@ -1,0 +1,83 @@
+.home-page {
+  .hero {
+    background: radial-gradient(circle at top left, rgba($utp-primary, .12), transparent 30%), $utp-white;
+    padding-block: 4rem;
+
+    @include responsive(tablet) {
+      padding-block: 5.5rem;
+    }
+  }
+
+  .hero-title {
+    color: $utp-black;
+    font-weight: 800;
+  }
+}
+
+.catalog-page {
+  .catalog-toolbar {
+    align-items: end;
+    display: grid;
+    gap: 1rem;
+
+    @include responsive(tablet) {
+      grid-template-columns: 1fr auto;
+    }
+  }
+}
+
+.product-page {
+  .product-detail-card {
+    background: $utp-white;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-sm;
+    padding: 1rem;
+  }
+}
+
+.cart-page {
+  .cart-item {
+    background: $utp-white;
+    border: 1px solid rgba($utp-black, .08);
+    border-radius: $radius-md;
+    padding: 1rem;
+  }
+
+  .cart-summary-box {
+    background: $utp-white;
+    border-radius: $radius-md;
+    box-shadow: $shadow-sm;
+    padding: 1.25rem;
+  }
+}
+
+.auth-page {
+  .auth-card {
+    background: $utp-white;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-md;
+    margin-inline: auto;
+    max-width: 30rem;
+    padding: 1.5rem;
+  }
+}
+
+.publish-page,
+.profile-page,
+.contact-page {
+  .page-card {
+    background: $utp-white;
+    border: 1px solid rgba($utp-black, .08);
+    border-radius: $radius-md;
+    padding: 1.25rem;
+  }
+}
+
+.not-found-page {
+  .not-found-code {
+    color: $utp-primary;
+    font-size: clamp(4rem, 16vw, 8rem);
+    font-weight: 800;
+    line-height: 1;
+  }
+}

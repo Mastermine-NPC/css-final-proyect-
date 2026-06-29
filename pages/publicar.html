@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Publicar un producto en UTP Marketplace.">
+    <title>UTP Marketplace | Publicar</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+  </head>
+  <body data-page="publish">
+    <div id="app-navbar"></div>
+    <main id="main-content" class="publish-page section">
+      <div class="container">
+        <header class="section-heading"><h1>Publicar producto</h1><p class="text-secondary">Formulario base listo para Firebase Storage y Firestore.</p></header>
+        <form id="publish-form" class="page-card row g-3" novalidate>
+          <div class="col-md-8"><label class="form-label" for="product-title">Titulo</label><input id="product-title" class="form-control" type="text" required></div>
+          <div class="col-md-4"><label class="form-label" for="product-category">Categoria</label><select id="product-category" class="form-select" required><option value="">Seleccionar</option><option value="books">Libros</option><option value="technology">Tecnologia</option><option value="accessories">Accesorios</option><option value="projects">Proyectos</option><option value="services">Servicios</option></select></div>
+          <div class="col-12"><label class="form-label" for="product-description">Descripcion</label><textarea id="product-description" class="form-control" rows="4" required></textarea></div>
+          <div class="col-md-3"><label class="form-label" for="product-condition">Condicion</label><select id="product-condition" class="form-select"><option value="new">Nuevo</option><option value="used">Usado</option></select></div>
+          <div class="col-md-3"><label class="form-label" for="publication-type">Tipo</label><select id="publication-type" class="form-select"><option value="sale">Venta</option><option value="service">Servicio</option></select></div>
+          <div class="col-md-2"><label class="form-label" for="product-price">Precio</label><input id="product-price" class="form-control" type="number" min="0" required></div>
+          <div class="col-md-2"><label class="form-label" for="product-stock">Stock</label><input id="product-stock" class="form-control" type="number" min="1" value="1" required></div>
+          <div class="col-md-2"><label class="form-label" for="product-campus">Sede</label><input id="product-campus" class="form-control" type="text" required></div>
+          <div class="col-md-6"><label class="form-label" for="product-image">Imagen</label><input id="product-image" class="form-control" type="file" accept="image/jpeg,image/png,image/webp"></div>
+          <div class="col-md-6"><div id="image-preview" class="empty-state h-100">Vista previa</div></div>
+          <p id="publish-error" class="text-danger" role="alert"></p>
+          <div class="col-12"><button id="publish-submit" class="btn btn-utp" type="submit">Publicar</button></div>
+        </form>
+      </div>
+    </main>
+    <div id="app-footer"></div>
+    <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite" aria-atomic="true"></div>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

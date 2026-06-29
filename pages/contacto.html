@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto y preguntas frecuentes de UTP Marketplace.">
+    <title>UTP Marketplace | Contacto</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+  </head>
+  <body data-page="contact">
+    <div id="app-navbar"></div>
+    <main id="main-content" class="contact-page section">
+      <div class="container">
+        <header class="section-heading"><h1>Contacto</h1><p class="text-secondary">Informacion, preguntas frecuentes y formulario.</p></header>
+        <div class="row g-4">
+          <section class="col-lg-5">
+            <div class="page-card mb-4">
+              <h2>Informacion</h2>
+              <p class="mb-0">Proyecto academico para demostrar frontend, Sass, Bootstrap y Firebase.</p>
+            </div>
+            <div class="accordion" id="faq-accordion">
+              <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-one" aria-expanded="true" aria-controls="faq-one">¿Hay pagos reales?</button></h2><div id="faq-one" class="accordion-collapse collapse show" data-bs-parent="#faq-accordion"><div class="accordion-body">No. La compra inicial es simulada.</div></div></div>
+              <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-two" aria-expanded="false" aria-controls="faq-two">¿Firebase ya esta activo?</button></h2><div id="faq-two" class="accordion-collapse collapse" data-bs-parent="#faq-accordion"><div class="accordion-body">Esta preparado con placeholders para conectar el proyecto real.</div></div></div>
+            </div>
+          </section>
+          <section class="col-lg-7">
+            <form id="contact-form" class="page-card" novalidate>
+              <div class="mb-3"><label class="form-label" for="contact-name">Nombre</label><input id="contact-name" class="form-control" type="text" required></div>
+              <div class="mb-3"><label class="form-label" for="contact-email">Correo</label><input id="contact-email" class="form-control" type="email" required></div>
+              <div class="mb-3"><label class="form-label" for="contact-subject">Asunto</label><input id="contact-subject" class="form-control" type="text" required></div>
+              <div class="mb-3"><label class="form-label" for="contact-message">Mensaje</label><textarea id="contact-message" class="form-control" rows="5" required></textarea></div>
+              <div class="form-check mb-3"><input id="contact-terms" class="form-check-input" type="checkbox" required><label class="form-check-label" for="contact-terms">Acepto ser contactado por el equipo</label></div>
+              <p id="contact-error" class="text-danger" role="alert"></p>
+              <button id="contact-submit" class="btn btn-utp" type="submit">Enviar</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </main>
+    <div id="app-footer"></div>
+    <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite" aria-atomic="true"></div>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+@mixin flex-center($gap: 0) {
+  align-items: center;
+  display: flex;
+  gap: $gap;
+  justify-content: center;
+}
+
+@mixin card-hover {
+  transition: box-shadow $transition-base, transform $transition-base;
+
+  &:hover,
+  &:focus-within {
+    box-shadow: $shadow-md;
+    transform: translateY(-.25rem);
+  }
+}
+
+@mixin responsive($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (min-width: $mobile) {
+      @content;
+    }
+  } @else if $breakpoint == tablet {
+    @media (min-width: $tablet) {
+      @content;
+    }
+  } @else if $breakpoint == desktop {
+    @media (min-width: $desktop) {
+      @content;
+    }
+  }
+}

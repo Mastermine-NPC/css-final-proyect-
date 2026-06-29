@@ -1,0 +1,28 @@
+@import "../../node_modules/bootstrap/scss/functions";
+
+@import "variables";
+@import "mixins";
+
+$primary: $utp-primary;
+$secondary: $utp-black;
+$light: $utp-light;
+$dark: $utp-dark;
+$font-family-sans-serif: $font-main;
+$border-radius: $radius-md;
+$border-radius-lg: $radius-lg;
+$btn-font-weight: 700;
+$btn-padding-y: .65rem;
+$btn-padding-x: 1rem;
+$input-padding-y: .65rem;
+$input-padding-x: .9rem;
+$input-focus-border-color: rgba($utp-primary, .65);
+$input-focus-box-shadow: 0 0 0 .25rem rgba($utp-primary, .18);
+$card-border-radius: $radius-md;
+$card-border-color: rgba($utp-black, .08);
+
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+@import "base";
+@import "layout";
+@import "components";
+@import "pages";

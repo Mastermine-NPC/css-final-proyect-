@@ -1,0 +1,90 @@
+.site-navbar {
+  background: $utp-white;
+  box-shadow: $shadow-sm;
+
+  .navbar-brand {
+    color: $utp-black;
+    font-weight: 800;
+  }
+
+  .nav-link {
+    border-radius: $radius-sm;
+    color: $utp-dark;
+    font-weight: 600;
+    padding-inline: .85rem;
+
+    &.active,
+    &:hover {
+      color: $utp-primary;
+    }
+  }
+}
+
+.site-logo-mark {
+  @include flex-center;
+  background: $utp-primary;
+  border-radius: $radius-sm;
+  color: $utp-white;
+  font-weight: 800;
+  height: 2rem;
+  width: 2rem;
+}
+
+#main-content {
+  min-height: 70vh;
+}
+
+.section {
+  padding-block: 3rem;
+
+  @include responsive(tablet) {
+    padding-block: 4.5rem;
+  }
+}
+
+.section-heading {
+  margin-bottom: 1.5rem;
+}
+
+.content-shell {
+  margin-inline: auto;
+  max-width: $max-content-width;
+  padding-inline: 1rem;
+}
+
+.filter-sidebar {
+  background: $utp-white;
+  border: 1px solid rgba($utp-black, .08);
+  border-radius: $radius-md;
+  padding: 1rem;
+  position: sticky;
+  top: 5rem;
+}
+
+.products-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+
+  @include responsive(tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include responsive(desktop) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.site-footer {
+  background: $utp-black;
+  color: rgba($utp-white, .82);
+  padding-block: 2rem;
+
+  a {
+    color: rgba($utp-white, .82);
+
+    &:hover {
+      color: $utp-white;
+    }
+  }
+}
